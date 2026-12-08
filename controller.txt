@@ -1,0 +1,11 @@
+import router from './route.js'
+
+// A simple route
+app.get('/', (req, res) => {
+    res.send('Hello ! ')
+})
+
+app.use('/user', router)
+
+app.get('/user/:username', usernameController)
+app.get('/search', searchController)
