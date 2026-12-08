@@ -6,30 +6,30 @@ My beginner notes and practice code for [Express.js](https://expressjs.com/), a 
 
 ### Core topics
 
-- [ ] 1. Creating an Express app
-- [ ] 2. Routing
-- [ ] 3. HTTP methods
-- [ ] 4. Middleware
-- [ ] 5. Templating (EJS)
-- [ ] 6. Serving static files
-- [ ] 7. Handling form data
-- [ ] 8. Connecting a database (MongoDB with Mongoose)
-- [ ] 9. Cookies
-- [ ] 10. Session management
-- [ ] 11. Authentication
-- [ ] 12. Building RESTful APIs
-- [ ] 13. Project structure
-- [ ] 14. Error handling
+1. Creating an Express app
+2. Routing
+3. HTTP methods
+4. Middleware
+5. Templating (EJS)
+6. Serving static files
+7. Handling form data
+8. Connecting a database (MongoDB with Mongoose)
+9. Cookies
+10. Session management
+11. Authentication
+12. Building RESTful APIs
+13. Project structure
+14. Error handling
 
 ### Extra topics
 
-- [ ] 15. Environment variables
-- [ ] 16. Nodemon
-- [ ] 17. Input validation
-- [ ] 18. CORS
-- [ ] 19. Security
-- [ ] 20. File uploads
-- [ ] 21. Deployment
+15. Environment variables
+16. Nodemon
+17. Input validation
+18. CORS
+19. Security
+20. File uploads
+21. Deployment
 
 ## Requirements
 
